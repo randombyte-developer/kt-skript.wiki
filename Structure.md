@@ -30,4 +30,4 @@ output-scripts-to-console=true
 warn-about-multiple-compile-requests=true
 ```
 
-`warn-about-multiple-compile` can safely be switched on or off, doesn't matter really. If enabled, you will be warned in the console when a plugin tries to compile and already read script. This can be activated when setting up all your scripts to ensure everything works correctly, but can be turned off once you're finished with it.
+`warn-about-multiple-compile` can safely be switched on or off, doesn't matter really. If enabled, you will be warned in the console when a plugin tries to compile an already read script. This can be activated when setting up all your scripts to ensure everything works correctly, but can be turned off once you're finished with it.
