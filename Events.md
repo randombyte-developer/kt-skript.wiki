@@ -6,4 +6,14 @@ registerListener<ClientConnectionEvent.Login> {
 }
 ```
 
-The [receiver](https://kotlinlang.org/docs/reference/lambdas.html#function-literals-with-receiver) of the function (essentially the `this`) is the [`Event`](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/Event.html) which is listened for.
+The [receiver](https://kotlinlang.org/docs/reference/lambdas.html#function-literals-with-receiver) of the function (essentially the `this`) is the [`Event`](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/Event.html) which is listened for. So in this example you can call:
+
+```
+registerListener<ClientConnectionEvent.Login> {
+  this.getConnection()
+  getConnection()
+  connection
+}
+```
+
+All these point to the exact same [function](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/network/ClientConnectionEvent.Login.html#getConnection--).
