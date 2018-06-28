@@ -11,6 +11,6 @@
 <details>
   <summary><b>Scripting</b></summary>
 
-  - [**Home**](https://github.com/randombyte-developer/kt-skript/wiki)
+  - [**Scripting**](https://github.com/randombyte-developer/kt-skript/wiki/Scripting)
 
 </details>
