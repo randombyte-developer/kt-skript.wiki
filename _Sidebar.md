@@ -12,5 +12,6 @@
   <summary><b>Scripting</b></summary>
 
   - [**Scripting**](https://github.com/randombyte-developer/kt-skript/wiki/Scripting)
+  - [**Events**](https://github.com/randombyte-developer/kt-skript/wiki/Events)
 
 </details>
