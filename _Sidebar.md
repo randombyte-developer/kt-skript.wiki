@@ -1,6 +1,8 @@
 <details>
   <summary>
+
     **General**
+
   </summary>
 
   - [**Home**](https://github.com/randombyte-developer/kt-skript/wiki)
