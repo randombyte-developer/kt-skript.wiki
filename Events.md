@@ -17,3 +17,13 @@ registerListener<ClientConnectionEvent.Login> {
 ```
 
 All these point to the exact same [function](https://jd.spongepowered.org/7.0.0/org/spongepowered/api/event/network/ClientConnectionEvent.Login.html#getConnection--).
+
+To make things easier, some events were directly named, so you can write:
+
+```
+onPlayerLogin {
+  // do stuff
+}
+```
+
+You can see all the available short named in the [events.kt](https://github.com/randombyte-developer/kt-skript/blob/master/src/main/kotlin/de/randombyte/ktskript/utils/events/events.kt).
