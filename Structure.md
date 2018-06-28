@@ -34,4 +34,5 @@ warn-about-multiple-compile-requests=true
 
 ## `default.imports`
 
-Read the [`.imports` page]() to learn more about the syntax of imports. This 'default' file acts globally to import certain things to all scripts. You can edit this file if you know what you're doing.
+Read the [`.imports` page](https://github.com/randombyte-developer/kt-skript/wiki/.imports) to learn more about the syntax of imports. This 'default' file acts globally to import certain things to all scripts. You can edit this file if you know what you're doing.
+
