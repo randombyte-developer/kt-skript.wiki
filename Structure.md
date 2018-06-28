@@ -36,3 +36,8 @@ warn-about-multiple-compile-requests=true
 
 Read the [`.imports` page](https://github.com/randombyte-developer/kt-skript/wiki/.imports) to learn more about the syntax of imports. This 'default' file acts globally to import certain things to all scripts. You can edit this file if you know what you're doing.
 
+## `scripts` folder
+
+In this folder you will put all your scripts `.ktskript` and script-specific `.imports` files. All those are loaded by default. You can group them into folders if you have many scripts.
+
+Scripts themselves can get already loaded scripts or load new ones outside the `scripts` folder.
