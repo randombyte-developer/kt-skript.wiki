@@ -4,7 +4,7 @@
 
 **Skript**, well the old Bukkit plugin, I just wanted people to know what this plugin does.
 
-You should start with reading the [Structure]() page.
+You should start with reading the [Structure](https://github.com/randombyte-developer/kt-skript/wiki/Structure) page.
 
 ### --- [Example scripts](https://github.com/randombyte-developer/kt-skript/tree/master/example-scripts) ---
 
