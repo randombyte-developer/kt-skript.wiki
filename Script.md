@@ -6,4 +6,4 @@ If another script loads a script, which is outside the `scripts` folder, the loa
 
 All scripts are written in [Kotlin](https://kotlinlang.org/). You can edit them with [Notepad++](https://notepad-plus-plus.org/) or any other text editor of your choice. You only have to save the file while the server is running and all scripts are reloaded.
 
-To get a feeling how scripts can look like, [see the example scripts]().
+To get a feeling how scripts can look like, [see the example scripts](https://github.com/randombyte-developer/kt-skript/tree/master/example-scripts).
