@@ -6,6 +6,6 @@
 
 You should start with reading the [Structure]() page.
 
-### [Example scripts](https://github.com/randombyte-developer/kt-skript/tree/master/example-scripts)
+### --- [Example scripts](https://github.com/randombyte-developer/kt-skript/tree/master/example-scripts) ---
 
 ### ===> [Get quick help on my Discord server](https://discord.gg/YrecCft) <===
