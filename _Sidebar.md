@@ -1,5 +1,7 @@
 <details>
-  <summary>**General**</summary>
+  <summary>
+    **General**
+  </summary>
 
   - [**Home**](https://github.com/randombyte-developer/kt-skript/wiki)
   - [**Structure**](https://github.com/randombyte-developer/kt-skript/wiki/Structure)
