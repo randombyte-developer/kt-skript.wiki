@@ -44,4 +44,6 @@ In this folder you will put all your scripts `.ktskript` and script-specific `.i
 
 Scripts themselves can get already loaded scripts or load new ones outside the `scripts` folder.
 
+[Learn more about scripts](https://github.com/randombyte-developer/kt-skript/wiki/Script)
+
 Once a script is created, modified or deleted, all scripts are unloaded and then loaded again. The `script-update-interval` can be set in the `general.conf`.
