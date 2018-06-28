@@ -7,3 +7,10 @@
   - [**Script**](https://github.com/randombyte-developer/kt-skript/wiki/Script)
 
 </details>
+
+<details>
+  <summary><b>Scripting</b></summary>
+
+  - [**Home**](https://github.com/randombyte-developer/kt-skript/wiki)
+
+</details>
