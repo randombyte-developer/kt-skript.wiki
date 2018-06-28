@@ -41,3 +41,5 @@ Read the [`.imports` page](https://github.com/randombyte-developer/kt-skript/wik
 In this folder you will put all your scripts `.ktskript` and script-specific `.imports` files. All those are loaded by default. You can group them into folders if you have many scripts.
 
 Scripts themselves can get already loaded scripts or load new ones outside the `scripts` folder.
+
+Once a script is created, modified or deleted, all scripts are unloaded and then loaded again. The 
