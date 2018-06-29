@@ -17,4 +17,4 @@ val account = player.economyAccount
 // do stuff
 ```
 
-Read more about economy in the official docs: https://docs.spongepowered.org/stable/en/plugin/economy/index.html.
+Read more about economy in the official docs: https://docs.spongepowered.org/stable/en/plugin/economy/index.html
