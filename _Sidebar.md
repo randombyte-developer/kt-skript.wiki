@@ -10,4 +10,5 @@
   - [**Configs**](https://github.com/randombyte-developer/kt-skript/wiki/Configs)
   - [**Events**](https://github.com/randombyte-developer/kt-skript/wiki/Events)
   - [**Services**](https://github.com/randombyte-developer/kt-skript/wiki/Services)
+  - [**Logging**](https://github.com/randombyte-developer/kt-skript/wiki/Logging)
   - [**Scripts as libraries**](https://github.com/randombyte-developer/kt-skript/wiki/Scripts-as-libraries)
