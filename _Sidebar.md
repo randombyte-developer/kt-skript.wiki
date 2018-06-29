@@ -7,3 +7,4 @@
 - **Scripting**
   - [**Scripting**](https://github.com/randombyte-developer/kt-skript/wiki/Scripting)
   - [**Events**](https://github.com/randombyte-developer/kt-skript/wiki/Events)
+  - [**Services**](https://github.com/randombyte-developer/kt-skript/wiki/Services)
