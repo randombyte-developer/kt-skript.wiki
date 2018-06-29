@@ -6,7 +6,7 @@
  
 - **Scripting**
   - [**Scripting**](https://github.com/randombyte-developer/kt-skript/wiki/Scripting)
-  - [**Script object**](https://github.com/randombyte-developer/kt-skript/wiki/Scripts-object)
+  - [**Script object**](https://github.com/randombyte-developer/kt-skript/wiki/Script-object)
   - [**Configs**](https://github.com/randombyte-developer/kt-skript/wiki/Configs)
   - [**Events**](https://github.com/randombyte-developer/kt-skript/wiki/Events)
   - [**Services**](https://github.com/randombyte-developer/kt-skript/wiki/Services)
