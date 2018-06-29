@@ -4,7 +4,7 @@
 
 **Skript**, well the old Bukkit plugin, I just wanted people to know what this plugin does.
 
-
+![Banner](https://raw.githubusercontent.com/randombyte-developer/kt-skript/master/art/Banner.png)
 
 You should start with reading the [Structure](https://github.com/randombyte-developer/kt-skript/wiki/Structure) page.
 
