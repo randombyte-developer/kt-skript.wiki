@@ -1,4 +1,4 @@
-Technically you can write in pure Kotlin and just be using the [SpongeAPI](https://jd.spongepowered.org).
+Technically you can write in pure Kotlin and just be using the [SpongeAPI](https://jd.spongepowered.org). You should know the SpongeAPI at least a bit, the [official docs](https://docs.spongepowered.org/) in various languages are the best place to start.
 
 But there a many 'helpers' built into KtSkript. You can find some in the [example scripts](https://github.com/randombyte-developer/kt-skript/tree/master/example-scripts) or documented here.
 
