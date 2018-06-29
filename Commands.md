@@ -14,5 +14,39 @@ Official docs: https://docs.spongepowered.org/stable/en/plugin/commands/index.ht
 Source: [`CommandSpec` helpers](https://github.com/randombyte-developer/kt-skript/blob/master/src/main/kotlin/de/randombyte/ktskript/utils/commands/commands.kt) and [`CommandElement` helpers](https://github.com/randombyte-developer/kt-skript/blob/master/src/main/kotlin/de/randombyte/ktskript/utils/commands/commandElements.kt)
 
 ```
-registerCommand("")
+registerCommand("examplecommand") {
+  action {
+    commandSource.sendMessage("Executed examplecommand!")
+  }
+}
+```
+
+```
+registerCommand("forplayers") {
+  action(onlyPlayers = true) {
+    player.give(ItemStack.of(ItemTypes.CAKE, 1))
+  }
+}
+```
+
+```
+registerCommand("test2") {
+  permission("test2.perm")
+  action {
+    commandSource.sendMessage("Executed test2!")
+  }
+}
+```
+
+```
+registerCommand("give") {
+  child("me", command {
+    arguments(integer("amount"), catalogedElement<ItemType>("item"))
+    action {
+      val amount = argument<Int>("amount")
+      val itemType = argument<ItemType>("item")
+      player.give(ItemStack.of(itemType, amount))
+    }
+  })
+}
 ```
