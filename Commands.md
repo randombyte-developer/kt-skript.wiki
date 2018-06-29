@@ -45,7 +45,9 @@ registerCommand("give") {
     action {
       val amount = argument<Int>("amount")
       val itemType = argument<ItemType>("item")
-      player.give(ItemStack.of(itemType, amount))
+      if (amount > 0) {
+        player.give(ItemStack.of(itemType, amount))
+      }
     }
   })
 }
