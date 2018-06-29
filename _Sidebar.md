@@ -1,5 +1,4 @@
-- **General**
-
+- ### General
   - [**Home**](https://github.com/randombyte-developer/kt-skript/wiki)
   - [**Structure**](https://github.com/randombyte-developer/kt-skript/wiki/Structure)
   - [**.imports**](https://github.com/randombyte-developer/kt-skript/wiki/.imports)
