@@ -4,6 +4,9 @@ There a many 'helpers' built into KtSkript. You can find some in the [example sc
 
 Nevertheless you can always [look at the source code](https://github.com/randombyte-developer/kt-skript/tree/master/src/main/kotlin/de/randombyte/ktskript/utils) to find out how everything is implemented. If there are some helpers missing you wish to be included, [open an issue](https://github.com/randombyte-developer/kt-skript/issues/new) or reach out to me on [my discord server](https://discord.gg/YrecCft).
 
+**If you have any problems with scripting, tell me at [my discord server](https://discord.gg/YrecCft).**
+Tell me what your goal is and I will help you through it.
+
   - [**Script object**](https://github.com/randombyte-developer/kt-skript/wiki/Script-object)
   - [**Configs**](https://github.com/randombyte-developer/kt-skript/wiki/Configs)
   - [**Events**](https://github.com/randombyte-developer/kt-skript/wiki/Events)
