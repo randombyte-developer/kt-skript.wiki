@@ -3,14 +3,17 @@ The config folder is like the following:
 ```
 + config
   + kt-skript
-     + general.conf
-     + default.imports
+     - general.conf
+     - default.imports
      + scripts
-        + script1.ktskript
-        + otherScript.ktskript
+        - script1.ktskript
+        - otherScript.ktskript
         + complex
-          + complex.ktskript
-          + complex.imports
+          - complex.ktskript
+          - complex.imports
+
+'+' are folders
+'-' are files
 ```
 
 Let's breaks this down:
