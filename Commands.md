@@ -3,9 +3,9 @@ Sources: https://github.com/randombyte-developer/kt-skript/tree/master/src/main/
 Execute commands:
 
 ```
-player.executeCommand("/warp spawn")
-Server.console.executeCommand("/say What a wonderful day!")
-Server.onlinePlayers.executeCommand("/warp event")
+player.executeCommand("warp spawn")
+Server.console.executeCommand("say What a wonderful day!")
+Server.onlinePlayers.executeCommand("warp event")
 ```
 
 Create new commands:
