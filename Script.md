@@ -1,4 +1,4 @@
-All scripts in the `scripts` folder all loaded by default. The `ID` of each script is its filename without the `.ktskript` extension. All `ID` have to be unique, no two scripts are allowed to have the same name.
+All scripts in the `scripts` folder all loaded by default. The `ID` of each script is its filename without the `.ktskript` extension. All `ID`s have to be unique, no two scripts are allowed to have the same name.
 
 The script is executed once it was loaded by the KtSkript plugin.
 
