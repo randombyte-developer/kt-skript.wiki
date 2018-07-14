@@ -12,6 +12,7 @@ Tell me what your goal is and I will help you through it.
   - [**Script object**](https://github.com/randombyte-developer/kt-skript/wiki/Script-object)
   - [**Configs**](https://github.com/randombyte-developer/kt-skript/wiki/Configs)
   - [**Events**](https://github.com/randombyte-developer/kt-skript/wiki/Events)
+  - [**Commands**](https://github.com/randombyte-developer/kt-skript/wiki/Commands)
   - [**Services**](https://github.com/randombyte-developer/kt-skript/wiki/Services)
   - [**Managers**](https://github.com/randombyte-developer/kt-skript/wiki/Managers)
   - [**Logging**](https://github.com/randombyte-developer/kt-skript/wiki/Logging)
