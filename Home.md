@@ -1,4 +1,4 @@
-*KtSkript is a plugin which allows you to write scripts for your server. It is ideal for very custom modifications to your server.*
+*KtSkript is a plugin which allows you to write scripts for your server. It is ideal for very custom modifications for your server.*
 
 **Kt** means [Kotlin](https://kotlinlang.org/), the programming language used for scripts.
 
