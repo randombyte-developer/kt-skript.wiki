@@ -17,7 +17,7 @@ Source: [`CommandSpec` helpers](https://github.com/randombyte-developer/kt-skrip
 ```
 registerCommand("examplecommand") {
   action {
-    commandSource.sendMessage("Executed examplecommand!")
+    commandSource.sendMessage("Executed examplecommand!".t)
   }
 }
 ```
