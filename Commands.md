@@ -51,3 +51,15 @@ registerCommand("giveme") {
   }
 }
 ```
+
+```
+registerCommand("topcmd") {
+  child("childcmd") {
+    arguments(integer("whatever"))
+    action {
+      val amount = argument<Int>("whatever")
+      "Some message and a number: $amount".t.broadcast()
+    }
+  }
+}
+```
