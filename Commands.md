@@ -40,16 +40,14 @@ registerCommand("test2") {
 ```
 
 ```
-registerCommand("give") {
-  child("me", command {
-    arguments(integer("amount"), catalogedElement<ItemType>("item"))
-    action {
-      val amount = argument<Int>("amount")
-      val itemType = argument<ItemType>("item")
-      if (amount > 0) {
-        player.give(ItemStack.of(itemType, amount))
-      }
+registerCommand("giveme") {
+  arguments(integer("amount"), catalogedElement<ItemType>("item"))
+  action {
+    val amount = argument<Int>("amount")
+    val itemType = argument<ItemType>("item")
+    if (amount > 0) {
+      player.give(ItemStack.of(itemType, amount))
     }
-  })
+  }
 }
 ```
