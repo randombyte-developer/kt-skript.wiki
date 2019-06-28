@@ -42,7 +42,7 @@ registerCommand("test2") {
 ```
 registerCommand("giveme") {
   arguments(integer("amount"), catalogedElement<ItemType>("item"))
-  action {
+  action(onlyPlayers = true) {
     val amount = argument<Int>("amount")
     val itemType = argument<ItemType>("item")
     if (amount > 0) {
