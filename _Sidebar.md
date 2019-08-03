@@ -10,6 +10,7 @@
   - [**Configs**](https://github.com/randombyte-developer/kt-skript/wiki/Configs)
   - [**Events**](https://github.com/randombyte-developer/kt-skript/wiki/Events)
   - [**Commands**](https://github.com/randombyte-developer/kt-skript/wiki/Commands)
+  - [**Economy**](https://github.com/randombyte-developer/kt-skript/wiki/Economy)
   - [**Services**](https://github.com/randombyte-developer/kt-skript/wiki/Services)
   - [**Managers**](https://github.com/randombyte-developer/kt-skript/wiki/Managers)
   - [**Logging**](https://github.com/randombyte-developer/kt-skript/wiki/Logging)
