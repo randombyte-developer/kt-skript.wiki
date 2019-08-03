@@ -25,5 +25,8 @@ val acc2 = EconomyService.getAccount("some-virtual-account")
 acc2 += 10.toBigDecimal()
 acc2 -= 10.toBigDecimal()
 
-
+val amount1 = acc2.balance
+val amount2 = amount1 * 20
+val amount3 = amount1 - 10.5
+val amount4 = amount1 + amount2 / 3.5
 ```
