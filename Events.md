@@ -26,4 +26,4 @@ onPlayerLogin {
 }
 ```
 
-You can see all the available short named events in the [events.kt](https://github.com/randombyte-developer/kt-skript/blob/master/src/main/kotlin/de/randombyte/ktskript/utils/events/events.kt).
+You can see all the available short named events in the [events.kt](https://github.com/randombyte-developer/kt-skript/blob/master/src/main/kotlin/de/randombyte/ktskript/utils/events/Events.kt).
