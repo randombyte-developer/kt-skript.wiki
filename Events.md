@@ -27,3 +27,12 @@ onPlayerLogin {
 ```
 
 You can see all the available short named events in the [events.kt](https://github.com/randombyte-developer/kt-skript/blob/master/src/main/kotlin/de/randombyte/ktskript/utils/events/Events.kt).
+
+## Forge events
+
+Here is a helper library script to register Forge events: https://github.com/randombyte-developer/kt-skript/tree/master/lib-scripts/forge-events
+
+## Pixelmon events
+
+Here is a helper library script to register Pixelmon events: https://github.com/randombyte-developer/kt-skript/tree/master/lib-scripts/pixelmon-events
+Thanks [@alexantoniades](https://github.com/alexantoniades)
